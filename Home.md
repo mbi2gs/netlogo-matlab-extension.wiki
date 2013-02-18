@@ -81,9 +81,7 @@ statements, persist in the Matlab environment between commands, and can be re-ac
 ##send-double:
 **Description:** Passes a variable of type "Double" to Matlab.
 
-**Input:** Variable of type double (just a NetLogo number), and a name for that variable to be stored 
-
-	   under in the Matlab environment.
+**Input:** Variable of type double (just a NetLogo number), and a name for that variable to be stored under in the Matlab environment.
 	   
 **Output:** None.
 
