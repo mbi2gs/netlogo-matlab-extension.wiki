@@ -93,9 +93,7 @@ statements, persist in the Matlab environment between commands, and can be re-ac
 ##send-double-list:
 **Description:** Passes a list of variables of type "Double" to Matlab.
 
-**Input:** List of variables of type double (just NetLogo numbers in a list), and a name for that variable to be stored 
-
-	   under in the Matlab environment.
+**Input:** List of variables of type double (just NetLogo numbers in a list), and a name for that variable to be stored under in the Matlab environment.
 	   
 **Output:** None.
 
