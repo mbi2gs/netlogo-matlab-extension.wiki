@@ -17,7 +17,7 @@ This software is distributed under the [MIT Open Source](http://opensource.org/l
 
 + Place the folder ("matlab") containing "matlab.jar" in your "Netlogo_v#/extensions/" directory.
 
-+ Place the file "matlabServer.m" in your Matlab path.
++ Place the file "matlabServer.m" in your Matlab path ([instructions to do this](http://www3.nd.edu/~nancy/Math20550/Homework/matlabpath.pdf)).
 
 To include the matlab extension in a netlogo script, place this at the head of your script:
 
