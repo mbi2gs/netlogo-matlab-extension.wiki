@@ -109,7 +109,7 @@ statements, persist in the Matlab environment between commands, and can be re-ac
 
 **Output:** String.
 
-**Example Usage: **
+**Example Usage:**
 
 	set myString matlab:get-string "varName"
 	
@@ -121,7 +121,7 @@ statements, persist in the Matlab environment between commands, and can be re-ac
 
 **Output: **List of strings.
 
-**Example Usage: **
+**Example Usage:**
 
 	set myString matlab:get-string-list "varName"
 	
@@ -145,7 +145,7 @@ statements, persist in the Matlab environment between commands, and can be re-ac
 
 **Output:** List of doubles.
 
-**Example Usage: **
+**Example Usage:**
 
 	set myList matlab:get-double-list "varName"
 	
