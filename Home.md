@@ -50,10 +50,26 @@ statements, persist in the Matlab environment between commands, and can be re-ac
 	
 	matlab:eval "b = {'efg' ; 'hi12'}"
 	
-	matlab:eval "initCobraToolbox()"
+	matlab:eval "someFunction()"
+
+**Note:** According to the [Matlab documentation](http://www.mathworks.com/help/matlab/ref/eval.html), the eval function cannot create variables. These simple examples (e.g. "a = 1 + 1") _will _create the variables such as "a" that can then be retrieved from within Netlogo. The difficulty is in getting values from your functions or scripts. The best workaround so far is to use the Matlab [assignin](http://www.mathworks.com/help/matlab/ref/assignin.html) command to create the variable in the workspace, rather than pass it back. You may find that Netlogo cannot run a function that was written after the extension was started (will print the error "empty command stream" in the Matlab window). If this happens, close Netlogo, write and save your function, then re-open Netlogo. 
+
+Try this example sequence:
+
+        In a Matlab function in your Matlab path:
+        function [] = test_function(testInt)
+           testMat = magic(testInt);
+           testEigs = eig(testMat);
+           assignin('base','retMat',testMat);
+           assignin('base','retEigs',testEigs;
+        end
 	
+        In Netlogo:
+        matlab:send-double "sendInt" 3 
+        matlab:eval "test_function(sendInt)"
+        set myEigs matlab:get-double-list "testEigs"
 	
-	
+
 ##send-string:
 **Description:** Passes a variable of type "String" to Matlab.
 
