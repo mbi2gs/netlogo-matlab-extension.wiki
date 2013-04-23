@@ -52,7 +52,7 @@ statements, persist in the Matlab environment between commands, and can be re-ac
 	
 	matlab:eval "someFunction()"
 
-**Note:** According to the [Matlab documentation](http://www.mathworks.com/help/matlab/ref/eval.html), the eval function cannot create variables. These simple examples (e.g. "a = 1 + 1") _will _create the variables such as "a" that can then be retrieved from within Netlogo. The difficulty is in getting values from your functions or scripts. The best workaround so far is to use the Matlab [assignin](http://www.mathworks.com/help/matlab/ref/assignin.html) command to create the variable in the workspace, rather than pass it back. You may find that Netlogo cannot run a function that was written after the extension was started (will print the error "empty command stream" in the Matlab window). If this happens, close Netlogo, write and save your function, then re-open Netlogo. 
+**Note:** According to the [Matlab documentation](http://www.mathworks.com/help/matlab/ref/eval.html), the eval function cannot create variables. These simple examples (e.g. "a = 1 + 1") _will_ create the variables such as "a" that can then be retrieved from within Netlogo. The difficulty is in getting values from your functions or scripts. The best workaround so far is to use the Matlab [assignin](http://www.mathworks.com/help/matlab/ref/assignin.html) command to create variables in the workspace, rather than pass them back. You may find that Netlogo cannot run a function that was written after the extension was started (will print the error "empty command stream" in the Matlab window). If this happens, close Netlogo, write and save your function, then re-open Netlogo. 
 
 Try this example sequence:
 
