@@ -72,6 +72,7 @@ Try this example sequence:
         matlab:send-double "sendInt" 3 
         matlab:eval "test_function(sendInt)"
         set myEigs matlab:get-double-list "retEigs"
+        show myEigs
 	
 
 ##send-string:
