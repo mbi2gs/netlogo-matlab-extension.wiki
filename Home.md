@@ -60,14 +60,18 @@ Try this example sequence:
         function [] = test_function(testInt)
            testMat = magic(testInt);
            testEigs = eig(testMat);
-           assignin('base','retMat',testMat);
-           assignin('base','retEigs',testEigs;
+           assignin('caller','retMat',testMat);
+           assignin('caller','retEigs',testEigs);
         end
 	
-        In Netlogo:
+        In Netlogo Script:
+        extensions[ matlab ]
+        globals [myEigs]
+
+        In Netlogo Command Center: 
         matlab:send-double "sendInt" 3 
         matlab:eval "test_function(sendInt)"
-        set myEigs matlab:get-double-list "testEigs"
+        set myEigs matlab:get-double-list "retEigs"
 	
 
 ##send-string:
