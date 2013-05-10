@@ -80,7 +80,7 @@ Try this example sequence:
     matlab:eval "a=1;"
     matlab:eval "slowFunction();a=a+1;"
     
-    ; Don't continue until the FBA is solved
+    ; Don't continue until slowFunction() is done
     set matlabReady? false
     let mlcount 0
     while [ matlabReady? = false ]
