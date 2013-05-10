@@ -24,8 +24,7 @@ To include the matlab extension in a netlogo script, place this at the head of y
 	extensions[matlab]
 
 When you include the Matlab extension, NetLogo will pause while Matlab starts up. A Matlab
-window will be opened, and you will be able to see the output from the server. This window 
-can be minimized and ignored. However, you will need to close these windows when you're done.
+window will be opened (unless you're running Linux), and you will be able to see the output from the server. This window can be minimized and ignored. However, you will need to close these windows when you're done.
 
 Because NetLogo only has two basic datatypes (Strings/Lists of strings and Doubles/Lists of Doubles) that are 
 Matlab-compatible, the functions provided by this extension only deal with passing those 
@@ -164,7 +163,7 @@ Try this example sequence:
 
 **Input:** The name for that variable as it appears in Matlab.
 
-**Output: **List of strings.
+**Output:** List of strings.
 
 **Example Usage:**
 
