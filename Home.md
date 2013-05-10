@@ -197,6 +197,6 @@ Try this example sequence:
 #================================================================	
 ##Versions:
 
-**Version 1.0:** February 2013. Tested with NetLogo 5.0.3 and MATLAB R2012a on Windows 7 and Ubuntu 12.04.
+**Version 1.0:** February 2013. Tested with NetLogo 5.0.3, 5.0.4 and MATLAB R2012a, R2013a on Windows 7 and Ubuntu 12.04.
 
 #================================================================
