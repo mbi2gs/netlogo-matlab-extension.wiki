@@ -10,6 +10,7 @@ and on code by Jan C. Thiele for the [Netlogo-R extension](http://netlogo-r-ext.
 This software is distributed under the [MIT Open Source](http://opensource.org/licenses/MIT) license.
 
 When using this software, please cite:
+
 Biggs MB, Papin JA. (2013). Novel Multiscale Modeling Tool Applied to _Pseudomonas_ _aeruginosa_ Biofilm Formation. _PLoS_ _ONE_, 8(10):e78011.
 
 ###================================================================
