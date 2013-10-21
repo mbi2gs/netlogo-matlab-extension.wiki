@@ -19,7 +19,7 @@ When using this software, please cite:
 ##Getting set up:
 + You will need to have [NetLogo](http://ccl.northwestern.edu/netlogo/) and [Matlab](http://www.mathworks.com/products/matlab/) installed before use of this extension. 
 
-+ Download the [NetLogo-Matlab-Extension](https://github.com/mbi2gs/netlogo-matlab-extension) as a ZIP file. Unzip it.
++ Download the [NetLogo-Matlab-Extension](https://github.com/mbi2gs/netlogo-matlab-extension/archive/master.zip) as a ZIP file. Unzip it.
 
 + Place the folder ("matlab") containing "matlab.jar" in your "Netlogo_v#/extensions/" directory.
 
