@@ -11,7 +11,7 @@ This software is distributed under the [MIT Open Source](http://opensource.org/l
 
 When using this software, please cite:
 
-Biggs MB, Papin JA. (2013). Novel Multiscale Modeling Tool Applied to _Pseudomonas_ _aeruginosa_ Biofilm Formation. _PLoS_ _ONE_, 8(10):e78011.
+[Biggs MB, Papin JA. (2013). Novel Multiscale Modeling Tool Applied to _Pseudomonas_ _aeruginosa_ Biofilm Formation. _PLoS_ _ONE_, 8(10):e78011.](http://www.plosone.org/article/info:doi/10.1371/journal.pone.0078011)
 
 ###================================================================
 
