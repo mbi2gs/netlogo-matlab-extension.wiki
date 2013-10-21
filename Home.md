@@ -1,6 +1,6 @@
 ###================================================================
 ###
-#  Matlab extension for NetLogo
+#  MatNet: The Matlab extension for NetLogo
   **Written by Matt Biggs, Feb 2013**
    **Contact: mb3ad [at] virginia [dot] edu**
 #
@@ -8,6 +8,10 @@ Based on code by Henrik Bengtsson for the [Matlab-R extension](http://rss.acs.un
 and on code by Jan C. Thiele for the [Netlogo-R extension](http://netlogo-r-ext.berlios.de/)
 
 This software is distributed under the [MIT Open Source](http://opensource.org/licenses/MIT) license.
+
+When using this software, please cite:
+Biggs MB, Papin JA. (2013). Novel Multiscale Modeling Tool Applied to _Pseudomonas_ _aeruginosa_ Biofilm Formation. _PLoS_ _ONE_, 8(10):e78011.
+
 ###================================================================
 
 ##Getting set up:
@@ -19,7 +23,7 @@ This software is distributed under the [MIT Open Source](http://opensource.org/l
 
 + Place the file "matlabServer.m" in your Matlab path ([instructions to do this](http://www3.nd.edu/~nancy/Math20550/Homework/matlabpath.pdf)).
 
-To include the matlab extension in a netlogo script, place this at the head of your script:
+To include the matlab extension in a NetLogo script, place this at the head of your script:
 
 	extensions[matlab]
 
