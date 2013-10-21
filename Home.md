@@ -23,11 +23,11 @@ Biggs MB, Papin JA. (2013). Novel Multiscale Modeling Tool Applied to _Pseudomon
 
 + Place the file "matlabServer.m" in your Matlab path ([instructions to do this](http://www3.nd.edu/~nancy/Math20550/Homework/matlabpath.pdf)).
 
-To include the matlab extension in a NetLogo script, place this at the head of your script:
+To include MatNet in a NetLogo script, place this at the head of your script:
 
 	extensions[matlab]
 
-When you include the Matlab extension, NetLogo will pause while Matlab starts up. A Matlab
+When you include MatNet, NetLogo will pause while Matlab starts up. A Matlab
 window will be opened (unless you're running Linux), and you will be able to see the output from the server. This window can be minimized and ignored. However, you will need to close these windows when you're done.
 
 Because NetLogo only has two basic datatypes (Strings/Lists of strings and Doubles/Lists of Doubles) that are 
