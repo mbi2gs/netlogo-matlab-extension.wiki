@@ -2,7 +2,7 @@
 ###
 #  MatNet: The Matlab extension for NetLogo
   **Written by Matt Biggs, Feb 2013**
-
+  **Updated by Ladislaus Dombrowski, May 2014**
   **Contact: mb3ad [at] virginia [dot] edu**
 #
 Based on code by Henrik Bengtsson for the [Matlab-R extension](http://rss.acs.unt.edu/Rdoc/library/R.matlab/html/R.matlab-package.html)
