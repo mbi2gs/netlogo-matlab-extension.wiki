@@ -5,6 +5,8 @@
   
   **Updated by Ladislaus Dombrowski, May 2014**
 
+  **Updated by Matt Biggs, Apr 2016**
+
   **Contact: mb3ad [at] virginia [dot] edu**
 #
 Based on code by Henrik Bengtsson for the [Matlab-R extension](http://rss.acs.unt.edu/Rdoc/library/R.matlab/html/R.matlab-package.html)
@@ -206,5 +208,5 @@ Try this example sequence:
 ##Versions:
 
 **Version 1.0:** February 2013. Tested with NetLogo 5.0.3, 5.0.4 and MATLAB R2012a, R2013a on Windows 7 and Ubuntu 12.04.
-
+**Version 2.0:** April 2016. Rested with NetLogo 5.3.1, MATLAB R2013a on Windows 7.
 #=========================================
