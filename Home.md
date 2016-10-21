@@ -27,7 +27,7 @@ When using this software, please cite:
 
 + Place the folder ("matlab") containing "matlab.jar" in your "Netlogo_v#/extensions/" directory.
 
-+ Place the file "matlabServer.m" in your Matlab path ([instructions to do this](http://www3.nd.edu/~nancy/Math20550/Homework/matlabpath.pdf)).
++ Place the file "matlabServer1.m" in your Matlab path ([instructions to do this](http://www3.nd.edu/~nancy/Math20550/Homework/matlabpath.pdf)).
 
 To include MatNet in a NetLogo script, place this at the head of your script:
 
