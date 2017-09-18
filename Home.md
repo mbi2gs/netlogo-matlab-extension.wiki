@@ -7,7 +7,7 @@
 
   **Updated by Matt Biggs, Apr 2016**
 
-  **Updated by Robert Grider, September 2017
+  **Updated by Robert Grider, September 2017**
 
   **Contact: mb3ad [at] virginia [dot] edu**
 #
